@@ -1,0 +1,12 @@
+HTTrack3.52-0 launched on Sat, 19 Dec 2026 22:15:08 at https://co.media/ +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2%f#f -F "Mozilla/5.0 (compatible; HTTrack/3.x; +https://www.httrack.com/)" -%F "<!-- Mirrored from {url} by HTTrack Website Copier/3.x [XR&CO], {date} -->" -%l "en, *" https://co.media/#httrack-bundle=co.media -O1 C:\httrack_x64-noinst-3.52.0\Websites\https___co.media_ +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+22:15:54	Error: 	"Not Found" (404) at link https://co.media/downloads/comedia-media-kit.pdf (from https://co.media/media-kit/)
+
+HTTrack Website Copier/3.52-0 mirror complete in 46 seconds : 132 links scanned, 130 files written (4580765 bytes overall) [3038001 bytes received at 66043 bytes/sec], 2215339 bytes transferred using HTTP compression in 27 files, ratio 21%, 26.4 requests per connection
+(1 errors, 0 warnings, 0 messages)
